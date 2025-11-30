@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    min-height: 300px;
+    /* border: 2px solid red; */
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 50px 40px;
+    background-color: antiquewhite;
+}
+.box-size{
+    flex-basis: calc(50% - 10px);
+    height: 100px;
+    border: 2px solid rgb(159, 127, 127);
+    border-radius: 25px;
+    transition: 0.3s;
+}
+.box-size:hover{
+    background-color: solid pink;
+
+}
+
+.items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+    transition: 0.3s;
+}
+.items h1:hover{
+    text-decoration: underline;
+    color: pink;
+
+}
